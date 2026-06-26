@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>白 | Personal Card</title>
+  <meta name="description" content="白的個人電子名片 Personal digital card.">
+  <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <canvas id="ambient-canvas" aria-hidden="true"></canvas>
+
+  <header class="site-header" aria-label="Page controls">
+    <a class="brand" href="#top" aria-label="白 home">
+      <span class="brand-mark">白</span>
+      <span class="brand-text" data-i18n="brand">電子名片</span>
+    </a>
+
+    <nav class="controls" aria-label="Display settings">
+      <button class="control-button" id="language-toggle" type="button" aria-label="Switch language">
+        <span class="control-icon" aria-hidden="true">文</span>
+        <span id="language-label">EN</span>
+      </button>
+      <button class="control-button icon-button" id="theme-toggle" type="button" aria-label="Toggle theme">
+        <span class="theme-icon" aria-hidden="true"></span>
+      </button>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow" data-i18n="eyebrow">Personal Digital Card</p>
+        <h1 id="hero-title">
+          <span data-i18n="heroTitleA">你好，我是</span>
+          <strong data-i18n="name">白</strong>
+        </h1>
+        <p class="hero-text" data-i18n="heroText">
+          來自高雄，正在走向生醫工程的學習旅程。
+        </p>
+      </div>
+
+      <div class="profile-shell" aria-label="Profile summary">
+        <div class="profile-card">
+          <div class="profile-topline">
+            <span data-i18n="cardLabel">Student Profile</span>
+            <span class="status-dot" aria-hidden="true"></span>
+          </div>
+          <div class="portrait" aria-hidden="true">
+            <span>白</span>
+          </div>
+          <h2 data-i18n="name">白</h2>
+          <p data-i18n="major">臺北醫學大學生物醫學工程學系</p>
+          <div class="metric-row" aria-label="Quick facts">
+            <div>
+              <span data-i18n="cityValue">高雄</span>
+              <small data-i18n="cityLabel">家鄉</small>
+            </div>
+            <div>
+              <span>3</span>
+              <small data-i18n="hobbyCount">興趣</small>
+            </div>
+            <div>
+              <span data-i18n="pathValue">繁星</span>
+              <small data-i18n="pathLabel">入學管道</small>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="info-grid" aria-label="About and contact">
+      <article class="info-panel wide">
+        <p class="section-kicker" data-i18n="aboutKicker">About</p>
+        <h2 data-i18n="aboutTitle">關於我</h2>
+        <p data-i18n="aboutBody">
+          我是高雄人，高中就讀私立高中，目前利用繁星推薦入取台北醫學大學生物醫學工程學系。
+        </p>
+      </article>
+
+      <article class="info-panel">
+        <p class="section-kicker" data-i18n="hobbyKicker">Interests</p>
+        <h2 data-i18n="hobbyTitle">興趣</h2>
+        <div class="tag-list" aria-label="Interests">
+          <span data-i18n="hobbyDrama">追劇</span>
+          <span data-i18n="hobbyManga">看漫畫</span>
+          <span data-i18n="hobbySport">運動</span>
+        </div>
+      </article>
+
+      <article class="info-panel contact-panel">
+        <p class="section-kicker" data-i18n="contactKicker">Contact</p>
+        <h2 data-i18n="contactTitle">聯絡方式</h2>
+        <button class="contact-button" type="button" id="contact-button">
+          <span data-i18n="contactValue">不跟你說</span>
+        </button>
+      </article>
+    </section>
+  </main>
+</body>
+</html>
